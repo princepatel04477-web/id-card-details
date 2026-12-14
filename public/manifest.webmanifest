@@ -1,0 +1,9 @@
+{
+  "name": "Bal Bhavan ID Card System",
+  "short_name": "Bal Bhavan ID",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#1E3A8A",
+  "description": "School ID card management portal for teachers, administrators, and printing operators."
+}
